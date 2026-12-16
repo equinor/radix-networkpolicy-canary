@@ -1,6 +1,6 @@
 module github.com/equinor/radix-canary-golang
 
-go 1.27.3
+go 1.27.5
 
 require github.com/rs/zerolog v1.34.0
 
